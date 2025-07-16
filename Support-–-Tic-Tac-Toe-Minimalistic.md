@@ -72,12 +72,12 @@ To suggest a feature, contact us below.
 
 ## CONTACT SUPPORT
 
-Email: contactalphaswirl@gmail.com
-Developer: Kash
-App: Tic Tac Toe Minimalistic
-Version: 1.0.0
-Supported Platforms: iOS 15+
-Languages: English (US)
+* Email: contactalphaswirl@gmail.com
+* Developer: Kaash
+* App: Tic Tac Toe Minimalistic
+* Version: 1.0.0
+* Supported Platforms: iOS 15+
+* Languages: English (US)
 
 When contacting us, please include:
 
