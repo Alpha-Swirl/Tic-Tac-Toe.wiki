@@ -23,22 +23,22 @@ Tic Tac Toe Minimalistic is a clean, ad-free, two-player version of the classic 
 
 ## FREQUENTLY ASKED QUESTIONS (FAQ)
 
-**Q: Does the app collect any data?**
+### Q: Does the app collect any data?
 A: No. The app does not collect, track, or transmit any personal or usage data. See our Privacy Policy for more info.
 
-**Q: Is the app safe for children?**
+### Q: Is the app safe for children?
 A: Yes. It contains no ads, no data collection, and no links.
 
-**Q: Can I play against a computer?**
+### Q: Can I play against a computer?
 A: Not in this version. It is designed for two players on the same device.
 
-**Q: Why can’t I hear sounds?**
+### Q: Why can’t I hear sounds?
 A: Make sure:
 * Device volume is up
 * Silent Mode is off (iOS)
 * App has media playback access
 
-**Q: How do I reset the score?**
+### Q: How do I reset the score?
 A: Closing and reopening the app resets the score. No manual reset option is currently available.
 
 ## TROUBLESHOOTING TIPS
