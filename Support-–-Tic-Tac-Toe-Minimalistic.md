@@ -73,7 +73,7 @@ To suggest a feature, contact us below.
 ## CONTACT SUPPORT
 
 * Email: contactalphaswirl@gmail.com
-* Developer: Kaash
+* Developer: Tony Lin
 * App: Tic Tac Toe Minimalistic
 * Version: 1.0.0
 * Supported Platforms: iOS 15+
